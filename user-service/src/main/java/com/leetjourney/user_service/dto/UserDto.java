@@ -11,4 +11,5 @@ public record UserDto(
         String address,
         boolean alerting,
         double energyAlertingThreshold
-) {}
+) {
+}
